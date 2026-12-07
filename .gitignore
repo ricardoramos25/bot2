@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+
+# Streamlit secrets and local state
+.streamlit/secrets.toml
+.streamlit/*.log
+
+# IDE and local tooling
+.vscode/
+.qodo/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
+.env.*
+!.env.example
